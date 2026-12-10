@@ -3010,3 +3010,9 @@ dorado_info["2026.287.00"] = {
         "Monterey Bay MBTS Mission - 2876G ISUS, and LISST payloads removed  - ctdToUse = ctd1 "
     ),
 }
+dorado_info["2026.342.02"] = {
+    "program": f"{MBTSLINE}",
+    "comment": (
+        "Monterey Bay MBTS Mission - 3426G ISUS, and LISST payloads removed  - ctdToUse = ctd1 "
+    ),
+}
